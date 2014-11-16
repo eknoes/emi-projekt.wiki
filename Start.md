@@ -2,12 +2,8 @@ In diesem repository entsteht ein Veranstaltungskalender als Projektarbeit im WS
 
 **Aufgabenstellung**
 Der Veranstaltungskalender sollte enthalten
-* Navigationsbereich mit Möglichkeit
-** der Suche nach Kalenderblatt, welches (Tag/Woche/Monat) ethält, die Eingabe eines Tages soll validiert werden
-** Auswahl von Veranstaltungen nach Kategorie
-* Bereich mit Kalenderblättern für ein Jahr mit
-** Eingetragenen Veranstaltungen
-** Zusätzlichen Informationen bei MouseOver, komplette Details bei MouseClick
+* Navigationsbereich mit Möglichkeit der Suche nach Kalenderblatt, welches (Tag/Woche/Monat) ethält, die Eingabe eines Tages soll validiert werden und Auswahl von Veranstaltungen nach Kategorie
+* Bereich mit Kalenderblättern für ein Jahr mit eingetragenen Veranstaltungen und zusätzlichen Informationen bei MouseOver, komplette Details bei MouseClick
 * Informationsseite zu Team, Styleguide, Mockups für Website (CardSorting)
 
 Folgende Teilaufgaben sind innerhalb des Projektes zu
