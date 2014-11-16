@@ -1,7 +1,3 @@
-In diesem repository entsteht ein Veranstaltungskalender als Projektarbeit im WS 2014/15 an der TU Dresden im Fach Einführung in die Medieninformatik.
-
-**Aufgabenstellung**
-
 Der Veranstaltungskalender sollte enthalten
 * Navigationsbereich mit Möglichkeit der Suche nach Kalenderblatt, welches (Tag/Woche/Monat) ethält, die Eingabe eines Tages soll validiert werden und Auswahl von Veranstaltungen nach Kategorie
 * Bereich mit Kalenderblättern für ein Jahr mit eingetragenen Veranstaltungen und zusätzlichen Informationen bei MouseOver, komplette Details bei MouseClick
