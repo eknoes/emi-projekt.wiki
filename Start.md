@@ -12,11 +12,11 @@ Der Veranstaltungskalender sollte enthalten
 
 Folgende Teilaufgaben sind innerhalb des Projektes zu
 bearbeiten:
-*Informationsbeschaffung (Audio, Video, Bilder und Text) zu Veranstaltungen in Dresden. Die Informationen sollen später pro Veranstaltung strukturiert (Verwendung Bereiche, Tabellen, Listen) angezeigt werden können.
-*Ermittlung der Navigationsstruktur mittels CardSorting (1. Übung).
-*Erstellung Styleguide
-*Erstellung des Layoutes unter Beachtung Styleguide und Verwendung von CSS mit Bereichen für Navigation und Anzeige von Kalenderblättern.
-*Umsetzung von Kalenderblättern und Verknüpfung mit Veranstaltungsdaten; Realisierung Filtern/Suche/Selektion (JavaScript und CSS);
-*Validierung der Eingabe eines Tages per Textfeld
-*MouseOver und Selektion für weiterführende Informationen anbieten (Realisierung mit JavaScript)
-*Dokumentation des Quellcodes
+* Informationsbeschaffung (Audio, Video, Bilder und Text) zu Veranstaltungen in Dresden. Die Informationen sollen später pro Veranstaltung strukturiert (Verwendung Bereiche, Tabellen, Listen) angezeigt werden können.
+* Ermittlung der Navigationsstruktur mittels CardSorting (1. Übung).
+* Erstellung Styleguide
+* Erstellung des Layoutes unter Beachtung Styleguide und Verwendung von CSS mit Bereichen für Navigation und Anzeige von Kalenderblättern.
+* Umsetzung von Kalenderblättern und Verknüpfung mit Veranstaltungsdaten; Realisierung Filtern/Suche/Selektion (JavaScript und CSS);
+* Validierung der Eingabe eines Tages per Textfeld
+* MouseOver und Selektion für weiterführende Informationen anbieten (Realisierung mit JavaScript)
+* Dokumentation des Quellcodes
