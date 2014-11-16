@@ -1,1 +1,1 @@
-Welcome to the emi-projekt wiki!
+In diesem repository entsteht ein Veranstaltungskalender als Projektarbeit im WS 2014/15 an der TU Dresden im Fach Einführung in die Medieninformatik.
