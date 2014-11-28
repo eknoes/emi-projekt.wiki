@@ -7,7 +7,8 @@ Diese Funktion checkt, ob ein bestimmter Zeitpunkt in einer bestimmten Zeitperio
 
 ***
 
-### getEvents(askDate, callback)  
+### getEvents(askDate, category, callback)  
+_Für alle Kategorien: category = "all", ansonsten kann eine (Sub)kategorie angegeben werden._  
 Diese Funktion gibt alle Events, die an dem jeweiligen Tag liegen, als Objekte in einem Array an die gegebene callback funktion weiter. Da das Auslesen der JSON-Datei asynchron verläuft, muss eine callback Funktion aufgerufen werden, es kann kein return genutzt werden.
 **Bsp:**  
 `getEvents("2014/11/24", function(result) {`  
