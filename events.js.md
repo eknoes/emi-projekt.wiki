@@ -14,3 +14,13 @@ Diese Funktion gibt alle Events, die an dem jeweiligen Tag liegen, als Objekte i
 `  var events = result;`  
 `});`  
 Events beinhaltet nun die Events des jeweiligen Tages als JSON-Objekt.
+
+***
+
+### getEventById(id, callback)  
+Diese Funktion gibt ein Event zurück, welches der ID zugeordnet ist. Gibt es mehrere Events unter dieser ID, wird das erste Event an die callback Funktion weitergegeben. Wenn es kein Event gibt, wird `false` an die callback Funktion weitergegeben.  
+**Bsp:**   
+`getEventByID(1, function(result) {`  
+`  var event = result;`  
+`});`  
+Event ist nun das Event mit der ID 1.
